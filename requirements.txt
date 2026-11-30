@@ -1,0 +1,13 @@
+dotenv
+fastapi
+httpx
+ipykernel
+ipywidgets
+numpy
+openai
+pydantic
+pytest
+python-multipart
+sounddevice
+SpeechRecognition
+uvicorn[standard]
